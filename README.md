@@ -11,6 +11,7 @@ Software engineer based in Montpellier, France. I build full-stack web applicati
 
 - LLM applications and AI agents (LangChain, Azure AI)
 - RAG, embeddings and vector search
+- Full-stack applications (Java/SpringBoot, React or Angular)
 - Python backends and data pipelines
 - Cloud and containers (Docker, Kubernetes)
 
