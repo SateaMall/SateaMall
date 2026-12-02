@@ -2,6 +2,14 @@
 
 Software engineer based in Montpellier, France. I build full-stack web applications with **Java/Spring Boot**, **React** and **Python**, and I'm moving towards **AI engineering**: LLM applications, RAG and the data pipelines behind them.
 
+<p align="center">
+  <a href="https://sateamall.github.io/">
+    <img src="https://img.shields.io/badge/🌐_Visit_my_portfolio-Ask_my_AI_assistant_anything-2ea44f?style=for-the-badge" alt="Visit my portfolio" height="50">
+  </a>
+  <br>
+  <sub>My portfolio has an AI assistant that answers your questions about my background and projects.</sub>
+</p>
+
 - 🔭 I designed, built and run **[LetMeLens](https://www.letmelens.com/satea-almallouhi)**, a photo portfolio SaaS in production on my own Linux server.
 - 🤖 Latest feature: a **self-hosted RAG assistant** for LetMeLens (FastAPI, LangChain, pgvector, Qwen via Ollama), running on a CPU-only server with no external AI provider.
 - 🌱 Currently learning: AI apps and agents on Azure (Microsoft AI-103).
@@ -40,5 +48,6 @@ Software engineer based in Montpellier, France. I build full-stack web applicati
 
 ## 📫 Contact
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://sateamall.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/satea-almallouhi)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sate3.mallouhi@gmail.com)
